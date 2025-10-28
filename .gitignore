@@ -1,0 +1,15 @@
+# Виртуальные окружения
+venv/
+.env/
+.venv/
+
+# Файлы конфигурации (все расширения)
+*.config
+config.py
+.env
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
